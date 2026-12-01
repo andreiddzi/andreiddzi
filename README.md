@@ -2,48 +2,21 @@
 
 **Software developer**
 
-Paris is sometimes in the rain.<br>
-I like building things that stay clear.
+I build back-end tools, APIs, and integrations for business workflows.
 
----
+Good software is not measured only by its size. A small, well-placed improvement can remove friction from an entire workflow. My background in QA and test automation shapes how I develop: understand the expected behavior, test the edges, and make failures visible.
 
-## Current work
+## Focus
 
-Python · JavaScript · Docker · ERP systems
+Back-end development · REST APIs · Integrations · ERP systems · Test automation
 
-I build back-end tools, REST APIs, integrations, and web applications.
-I work with endpoints, data, business processes, and custom ERP extensions.
+## Tools
 
-My path started in QA—manual testing, then automation in Python and Java.
-That is still the way I think: test the edges, keep the behavior visible,
-and make failures loud instead of silent.
-
-<br>
-
-## Stack
-
-| | |
-|---|---|
-| Languages | Python, JavaScript / TypeScript, Java, SQL |
-| Back-end | Python, PostgreSQL, REST APIs |
-| Front-end | Vanilla JavaScript, HTML, CSS |
-| Tools | Docker, Docker Compose |
-| Practice | Testing, automation, data processing |
-| Field | ERP and business-process tooling |
-
-<br>
+Python · JavaScript / TypeScript · Java · SQL · PostgreSQL · Docker
 
 ## Languages
 
 English · Français · Deutsch · Русский
-
-<br>
-
-## Notes
-
-[Writing](./blog/) is a work in progress.
-
-<br>
 
 ## Contact
 
